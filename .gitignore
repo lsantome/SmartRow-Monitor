@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+.gradle/
+.idea/
+*.log
+.DS_Store
+# Secretos y artefactos de firma (no deben llegar nunca al repo)
+*.keystore
+*.jks
+*.p12
+keystore.properties
+local.properties
+*.apk
+*.aab
+.env
+.env.*
