@@ -1,0 +1,13 @@
+{
+  "name": "remoerg",
+  "version": "0.6.0",
+  "description": "Monitor de ergómetro de remo (SmartRow Power Handle) por Bluetooth FTMS: PWA con métricas en vivo, entrenos por intervalos, gráfica y FC.",
+  "private": true,
+  "license": "MIT",
+  "type": "commonjs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "build:pwa": "node scripts/build-pwa.js"
+  }
+}
